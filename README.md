@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-11-28
+### 2026-11-29
 
-**[OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232)** NEW
+**[LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821)** NEW
 
 *Published: 2026-11-25*
 
-*Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, etc.*
+*Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu, Guanchu Wang, Qianru Sun*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/OS-Copilot/OS-Omni)
+[![](https://img.shields.io/badge/GitHub%20Stars-105-blue)](https://github.com/datamllab/LoopTitan)
 
 ---
 
 
-**[Restoring Diversity in Distilled Image and Video Generators by Probing Activations](https://huggingface.co/papers/2611.18550)** NEW
+**[Non-penetrating World Models](https://huggingface.co/papers/2611.27963)** NEW
+
+*Published: 2026-11-20*
+
+*Yuhang Dai, Yinwei Wu, Ziyue Lin, Han Ji, Xingyi Yang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-75-blue)](https://github.com/yuhangdai427/NoPeWorld)
+
+---
+
+
+**[MMFlash: Faster Speculative Decoding for Vision-Language Models](https://huggingface.co/papers/2611.18482)** NEW
 
 *Published: 2026-11-13*
 
-*Furkan Horoz, Ozgur Kara, Kaan Oktay, Adil Kaan Akan, Atakan Kara, Anand Bhattad, James Matthew Rehg*
+*Sicheng Feng, Zigeng Chen, Song Wang, Gongfan Fang, Xinchao Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/H-furkan/rediverse)
-
----
-
-
-**[AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher](https://huggingface.co/papers/2611.26510)** NEW
-
-*Published: 2026-11-19*
-
-*Guoxin Chen, Shuang Sun, Fanzhe Meng, Xinyu Tang, Ruihua Song, Wayne Xin Zhao*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/RUCAIBox/AutoMaster)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/fscdc/MMFlash)
 
 ---
 
 
-**[R$^2$Orch: Recursive Self-Improvement for Agent Orchestration via Self-Play within a Skill-Internalization Loop](https://huggingface.co/papers/2610.22740)** NEW
+**[BrickWright: Agentic Creation of Physically Feasible Brick Builds](https://huggingface.co/papers/2610.31651)** NEW
 
 *Published: 2026-10-22*
 
-*Mingda Zhang, Yun Huang, Qiang Huang, Yanjin Li, Rui Qian, Qichao Zhao, Tiesunlong Shen, Na Zhao, Jian Wang, Xiaoying Tang*
+*Ava Pun, Kevin Dai, Sally Chen, Maxwell Jones, Ruixuan Liu, Kangle Deng, Changliu Liu, Maneesh Agrawala, Deva Ramanan, Jun-Yan Zhu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-52-blue)](https://github.com/beita6969/R2Orch)
+[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/AvaLovelace1/brickwright)
 
 ---
 
 
-**[Training Foundation Models with a Single Algorithm](https://huggingface.co/papers/2610.40564)** NEW
+**[Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion](https://huggingface.co/papers/2610.25276)** NEW
 
-*Published: 2026-10-29*
+*Published: 2026-10-18*
 
-*Yuda Song, Alvin Zhang, Fahim Tajwar, Daman Arora, Jeff Schneider, Daniel Khashabi, Ruslan Salakhutdinov, J. Andrew Bagnell, Aarti Singh, Andrea Zanette*
+*Yushi Lan, Zeren Jiang, Koichi Namekata, Xingang Pan, Chuanxia Zheng, Andrea Vedaldi*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-51-blue)](https://github.com/yudasong/unified-training)
+[![](https://img.shields.io/badge/GitHub%20Stars-50-blue)](https://github.com/NIRVANALAN/Holo4D)
 
 ---
 
