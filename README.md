@@ -11,48 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-01
+### 2026-12-02
 
-**[Reconsolidatable Streaming 3D Reconstruction](https://huggingface.co/papers/2611.36099)** NEW
+**[Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932)** NEW
+
+*Published: 2026-11-27*
+
+*Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong, Xiao-Ming Wu, Qingyi Tao, Zhonghua Wu, Bixuan Jin, Fei Wang, Zhi Hou, Xiaogang Wang, Xingang Pan, Chen Change Loy*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-370-blue)](https://github.com/Luo-Yihang/Mundo)
+
+---
+
+
+**[FrontierVideo: Benchmarking Coding Agents for Professional Video Production](https://huggingface.co/papers/2611.39988)** NEW
+
+*Published: 2026-11-29*
+
+*FrontierVideo Bench Team*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-264-blue)](https://github.com/FrontierVideo/FrontierVideo)
+
+---
+
+
+**[Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model](https://huggingface.co/papers/2611.41771)** NEW
+
+*Published: 2026-11-30*
+
+*Matthias Heyrman, Marco Hutter*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-261-blue)](https://github.com/leggedrobotics/terrain-grounded-imagination)
+
+---
+
+
+**[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://huggingface.co/papers/2611.31098)** NEW
 
 *Published: 2026-11-26*
 
-*Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao, Nan Xue, Xing Zhu, Yujun Shen, Yinghao Xu*
+*Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng, Xiang Xiao, Haoran Lu, Fan Xu, Lu Shi, Daochen Shi, Ruihua Zhang, Wei Zhan, Masayoshi Tomizuka, Ruihai Wu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-560-blue)](https://github.com/Robbyant/lingbot-map-v2) ![](https://img.shields.io/badge/Citations-1-9cf)
-
----
-
-
-**[SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems](https://huggingface.co/papers/2611.29912)** NEW
-
-*Published: 2026-11-24*
-
-*Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu, Ruizhen Hu, Sida Peng, Xiaowei Zhou*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-263-blue)](https://github.com/zju3dv/SuperNav/blob/main/SuperNav_v1_5/README.md)
+[![](https://img.shields.io/badge/GitHub%20Stars-170-blue)](https://github.com/real2worlds2real/real2worlds2real) ![](https://img.shields.io/badge/Citations-1-9cf)
 
 ---
 
 
-**[RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation](https://huggingface.co/papers/2611.03850)** NEW
+**[High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://huggingface.co/papers/2611.34929)** NEW
 
-*Published: 2026-11-21*
+*Published: 2026-11-25*
 
-*Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, Kai Ye, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao*
+*Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-96-blue)](https://github.com/MINT-SJTU/RoboScope-Kit)
-
----
-
-
-**[MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172)** NEW
-
-*Published: 2026-11-26*
-
-*Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/MediaStorm-Tech/MediaStormBench)
+[![](https://img.shields.io/badge/GitHub%20Stars-127-blue)](https://github.com/White-YC/pixelmatte)
 
 ---
 
