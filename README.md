@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-05
+### 2026-12-06
 
-**[Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332)** NEW
+**[USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://huggingface.co/papers/2612.03411)** NEW
+
+*Published: 2026-12-02*
+
+*Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou, Ruihua Zhang, Ziwei Wang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-106-blue)](https://github.com/NVlabs/USDCraft)
+
+---
+
+
+**[DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://huggingface.co/papers/2612.02821)** NEW
 
 *Published: 2026-12-01*
 
-*Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou*
+*Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-605-blue)](https://github.com/LumineResearch/Lumine2)
-
----
-
-
-**[SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning](https://huggingface.co/papers/2612.06090)** NEW
-
-*Published: 2026-12-03*
-
-*Haoxiang Ma, Jiahao Jiang, Liqun He, Xiaoxu Xu, Yuxiang Zhou, Ziyan He, Jiafei Cao, Jiaqi Peng, Hangxu Liu, Guosheng Li, Zhaxizhuoma, Hongtao Zhang, Yili Tang, Yunsong Zhou, Yang Tian, Junhao Cai, Yangkun Zhu, Yuan Gao, Xing Gao, Dongzhan Zhou, Ming Zhou, Chunhua Shen, Yao Mu, Weinan Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-581-blue)](https://github.com/Sage-PhysicalAI/SageVLA-A-series)
+[![](https://img.shields.io/badge/GitHub%20Stars-78-blue)](https://github.com/allenai/dr-tulu2)
 
 ---
 
 
-**[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://huggingface.co/papers/2612.05986)** NEW
+**[Diffusion-Based View Synthesis Revisited](https://huggingface.co/papers/2612.06207)** NEW
 
 *Published: 2026-12-03*
 
-*Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang, Yunpeng Zhang, Xue Zheng, Wenlin Liu, Yun Wang, Junfeng Ni, Mingju Gao, Hongyu Pan, Yilun Chen, Zhongxu Sun, Yandan Yang, Fei Yu, Zengye Ge, Mingchao Sun, Yu Liu, Yongchang Zhang, Zhicheng Liu, Zhe Gao, Tingbing Xu, Jiacheng Sui, Junnan Lai, etc.*
+*Jian Zhang, Bangya Liu, Nuo Chen, Hao Wang, Sisong Bei, Xinyu Gong, Gordon Wetzstein, Yipeng Wang, Zhiwen Fan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-2,636-blue)](https://github.com/amap-cvlab/ABot-World)
+[![](https://img.shields.io/badge/GitHub%20Stars-70-blue)](https://github.com/phai-lab/ViewNext)
 
 ---
 
 
-**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://huggingface.co/papers/2612.05524)** NEW
+**[Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-12-02*
 
-*Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen, Jingyu Xin, Yuxin Jiang, Guanqi Zhan, Liming Lu, Junyu Chen, Wenhang Ge, Qi Mao, Yixuan Ye, Dongyue Lu, Junchao Huang, Mike Zheng Shou, Song Han, Han Cai*
+*Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-474-blue)](https://github.com/NVlabs/AnyFlow)
+[![](https://img.shields.io/badge/GitHub%20Stars-61-blue)](https://github.com/zgcagi/Recurloop)
 
 ---
 
 
-**[TensorLean: Formal Verification of Production GPU Kernels](https://huggingface.co/papers/2612.05654)** NEW
+**[VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](https://huggingface.co/papers/2611.38151)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-11-27*
 
-*Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu*
+*Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-221-blue)](https://github.com/TensorLean/TensorLean)
+[![](https://img.shields.io/badge/GitHub%20Stars-181-blue)](https://github.com/Steller-Chen/VideoRSI-code)
 
 ---
 
