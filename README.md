@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-09
+### 2026-12-10
 
-**[Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429)** NEW
-
-*Published: 2026-12-07*
-
-*Jintao Zhang, Kai Jiang, Jintao Chen, Deyuan Liu, Yaole Wang, Xu Wang, Jungang Li, Zinan Guo, Qi Jia, Kunyan Dai, Xiaohang Wang, Yangshuai Liu, Haopeng Jin, Jingjiang Zhou, Zikun Dai, Zhanqiang Zhang, Huimei Wu, Shuyue Xiong, Baijun Song, Xuanyi Liu, Siyu Tao, Haoxu Wang, Ran Li, Dechuang Chen, Yuji Wang, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-849-blue)](https://github.com/shengshu-ai/Vidu-S3)
-
----
-
-
-**[Nanolize Code with Agents](https://huggingface.co/papers/2612.10354)** NEW
+**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
 
 *Published: 2026-12-07*
 
-*Yukang Chen, Weian Mao, Yi Ge, Tianhe Ren, Wei Huang, Bohan Zhang, Shuai Yang, Zhengqin Li, Shaoteng Liu, Zeming Li, Haotong Lin, Xihui Liu, Xiaojuan Qi, Song Han*
+*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-471-blue)](https://github.com/NVlabs/nanolize)
+[![](https://img.shields.io/badge/GitHub%20Stars-502-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
 
 ---
 
 
-**[LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](https://huggingface.co/papers/2612.11071)** NEW
+**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
+
+*Published: 2026-12-08*
+
+*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-778-blue)](https://github.com/adventists-ai/sophon-realtime)
+
+---
+
+
+**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
+
+*Published: 2026-12-08*
+
+*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-247-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
+
+---
+
+
+**[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://huggingface.co/papers/2612.11416)** NEW
 
 *Published: 2026-12-07*
 
-*Xiaofeng Mao, Peijia Lin, Shaohao Rui, Yibo Zhang, Ruiyu Yan, Weijie Ma*
+*Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-290-blue)](https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni)
-
----
-
-
-**[Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem](https://huggingface.co/papers/2612.02356)** NEW
-
-*Published: 2026-12-01*
-
-*Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou, Junzhi Ning, Lu Lu, Mouxiao Bian, Yun Zhong, Shaocong Wei, Min Cen, Jiawei Chen, Ye Du, Sida Song, Huihui Xu, Tianbin Li, Diping Song, Jin Ye, Weiqian Zhao, Wei Li, Cheng Tang, Qiujuan Yan, Jinru Ding, Kangkun Mao, Zheng Yuan, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/uni-medical/Sage-Med-Harness)
+[![](https://img.shields.io/badge/GitHub%20Stars-160-blue)](https://github.com/om-ai-lab/VLX-Decide)
 
 ---
 
 
-**[OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://huggingface.co/papers/2612.02432)** NEW
+**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-08*
 
-*Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie*
+*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-60-blue)](https://github.com/UCSC-VLAA/OpenEmbed)
+[![](https://img.shields.io/badge/GitHub%20Stars-117-blue)](https://github.com/AmphionTeam/AmphionLive)
 
 ---
 
