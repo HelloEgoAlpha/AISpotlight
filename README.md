@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-10
+### 2026-12-11
 
-**[EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://huggingface.co/papers/2612.11880)** NEW
+**[WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://huggingface.co/papers/2612.15097)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-09*
 
-*Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng, Yifei Song, Zekai Gu, Zhipeng Yu, Peng Wang, Yan-Pei Cao*
+*Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang, Qijie Wei, Guanyou He, Jinjing Huang, Chen Ling, Rihong Qiu, Feng Lin, Fengyun Rao, Jing Lyu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-502-blue)](https://github.com/VAST-AI-Research/EdenLive) ![](https://img.shields.io/badge/Citations-10-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,911-blue)](https://github.com/Tencent/WeMM-Embedding)
 
 ---
 
 
-**[Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model](https://huggingface.co/papers/2612.12517)** NEW
+**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://huggingface.co/papers/2612.05086)** NEW
+
+*Published: 2026-12-03*
+
+*Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-152-blue)](https://github.com/naver-ai/seoul-world-model-2)
+
+---
+
+
+**[Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research](https://huggingface.co/papers/2612.03329)** NEW
+
+*Published: 2026-12-02*
+
+*Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-86-blue)](https://github.com/imbernoulli/fantastic-ml)
+
+---
+
+
+**[InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://huggingface.co/papers/2612.04415)** NEW
+
+*Published: 2026-12-01*
+
+*Junwei Yu, Tsung-Han Wu, Zirui Wang, Fangzhou Zhao, Guanyou Li, Joseph E. Gonzalez, Adam Yala, David M. Chan, XuDong Wang, Trevor Darrell*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-84-blue)](https://github.com/InSync-robotics/InSync)
+
+---
+
+
+**[WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://huggingface.co/papers/2612.13700)** NEW
 
 *Published: 2026-12-08*
 
-*Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song, Zhaoyi Zhang, Shude Yang, Yu Yao*
+*Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang, Zhao Wang, Zhengtao Wu, Hao Yan, Ge Wu, Hao Sun, Tao Liu, Yaqi Cai, Wei Li, Bo Zheng*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-778-blue)](https://github.com/adventists-ai/sophon-realtime)
-
----
-
-
-**[RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://huggingface.co/papers/2612.12838)** NEW
-
-*Published: 2026-12-08*
-
-*Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji, Junlin Chen, Meng Chen, Jianwen Chen, Shi Qiu, Wenhao Zheng, Zhaoyang Wang, Huichi Zhou, Sicong Jiang, Haoting Zhang, Jiaqi Liu, Xingbo Du, Yanqing Liu, Nuo Yi, Peng Xia, Xiaoke Huang, Lei Cai, Fang Wu, Zijun Wang, Juncheng Wu, Siyu Lin, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-247-blue)](https://github.com/aiming-lab/RSI-Exam) ![](https://img.shields.io/badge/Citations-6-9cf)
-
----
-
-
-**[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://huggingface.co/papers/2612.11416)** NEW
-
-*Published: 2026-12-07*
-
-*Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, Kyusong Lee*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-160-blue)](https://github.com/om-ai-lab/VLX-Decide)
-
----
-
-
-**[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](https://huggingface.co/papers/2612.13684)** NEW
-
-*Published: 2026-12-08*
-
-*Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-117-blue)](https://github.com/AmphionTeam/AmphionLive)
+[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct)
 
 ---
 
