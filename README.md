@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-16
+### 2026-12-17
 
-**[WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://huggingface.co/papers/2612.01618)** NEW
+**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
 
-*Published: 2026-12-01*
+*Published: 2026-12-15*
 
-*Shaobin Zhuang, Zhipeng Huang, Canmiao Fu, Xiaoqiang Zhou, Hao Lu, Ying Zhang, Chen Li, Jing Lyu, Yali Wang*
+*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-530-blue)](https://github.com/WeChatCV/WeGen2)
-
----
-
-
-**[CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082)** NEW
-
-*Published: 2026-12-11*
-
-*CAMEL-AI.org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev, Ahmed Awelkair, Canyu Chen, Hongyi Chen, Junting Chen, Linyao Chen, Zikang Chen, Ziqi Chen, Lixue Cheng, Zifeng Ding, Yiqun Duan, Peilin Feng, Hejia Geng, Hasan Abed Al Kader Hammoud, Rui Han, Hesam Sheikh Hassani, Yuan He, Bonian Hu, Xianglong Hu, Shengsong Huang, Hani Itani, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-18,124-blue)](https://github.com/camel-ai/camel)
+[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
 
 ---
 
 
-**[Irodori-TTS v5 Technical Report](https://huggingface.co/papers/2612.20156)** NEW
+**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
 
-*Published: 2026-12-12*
+*Published: 2026-12-15*
 
-*Chihiro Arata*
+*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-1,884-blue)](https://github.com/Aratako/Irodori-TTS)
-
----
-
-
-**[Valen-Decision-1.5 Technical Report](https://huggingface.co/papers/2612.19976)** NEW
-
-*Published: 2026-12-12*
-
-*Valen-Team*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-979-blue)](https://github.com/Valen-Team/Valen)
+[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
 
 ---
 
 
-**[WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://huggingface.co/papers/2612.11702)** NEW
+**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
+
+*Published: 2026-12-06*
+
+*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
+
+---
+
+
+**[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://huggingface.co/papers/2612.11533)** NEW
 
 *Published: 2026-12-07*
 
-*Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang, Zhihang Zhong, Shaofeng Zhang, Ying Shan, Yanyong Zhang*
+*Haiquan Lu, Zigeng Chen, Xinchao Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-145-blue)](https://github.com/TencentARC/WorldRender)
+[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
+
+---
+
+
+**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
+
+*Published: 2026-12-14*
+
+*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
 
 ---
 
