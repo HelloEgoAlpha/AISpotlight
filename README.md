@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-17
+### 2026-12-18
 
-**[Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://huggingface.co/papers/2612.24780)** NEW
+**[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://huggingface.co/papers/2612.27215)** NEW
 
-*Published: 2026-12-15*
+*Published: 2026-12-16*
 
-*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang*
+*Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour, Liyuan Zhu, Alex Trevithick, Rafał Karp, Enting Liu, Shalini De Mello, Ismini Lourentzou, Arash Vahdat*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-5,499-blue)](https://github.com/baidu/Unlimited-SVG)
-
----
-
-
-**[Theta: A Foundation Model of Neural Networks](https://huggingface.co/papers/2612.25075)** NEW
-
-*Published: 2026-12-15*
-
-*Boris Knyazev, Urban Lutz, Damian Falk, David Jin, Aron Asefaw, Léo Meynent, Moritz Grävinghoff, Tobias Ettling, Konstantinos Tzevelekakis, Rico Städeli, Damian Borth*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-795-blue)](https://github.com/weightspacelabs/theta)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,155-blue)](https://github.com/NVlabs/fastgen)
 
 ---
 
 
-**[ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training](https://huggingface.co/papers/2612.09708)** NEW
+**[Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](https://huggingface.co/papers/2612.05410)** NEW
 
-*Published: 2026-12-06*
+*Published: 2026-12-03*
 
-*ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang, Shuai Chen, Zhangquan Chen, Wenjun Feng, Jinghao Guo, Guang Liang, Xinping Lei, Hao Liu, Shuai Liu, Yuxuan Ren, Jinbo Sun, Chuyang Wei, Yantai Xie, Yanzhi Zhang, Kexin Zhou, Minghang Zhu, Kai Chen, Yitong Duan, Weiyang Jin, Tie-Yan Liu, Duyu Tang, etc.*
+*Bagzhan Karl*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-130-blue)](https://github.com/zgcagi/ZGCM-1.5)
-
----
-
-
-**[LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://huggingface.co/papers/2612.11533)** NEW
-
-*Published: 2026-12-07*
-
-*Haiquan Lu, Zigeng Chen, Xinchao Wang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-76-blue)](https://github.com/haiquanlu/LoopMax)
+[![](https://img.shields.io/badge/GitHub%20Stars-214-blue)](https://github.com/Manifestro/caesura)
 
 ---
 
 
-**[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951)** NEW
+**[Nostos: Towards Place Permanence in Interactive World Generation](https://huggingface.co/papers/2612.04759)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-03*
 
-*Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen*
+*Guoxi Huang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-73-blue)](https://github.com/TencentARC/JiT-World)
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/BinCVER/nostos)
+
+---
+
+
+**[SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://huggingface.co/papers/2612.14607)** NEW
+
+*Published: 2026-12-09*
+
+*Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu, Delin Qu, Jiacheng Bao, Haoran Yang, Dong Wang, Zhigang Wang, Bin Zhao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-173-blue)](https://github.com/xkqin/SpatialRT)
+
+---
+
+
+**[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://huggingface.co/papers/2612.27220)** NEW
+
+*Published: 2026-12-16*
+
+*Or Tal, Yossi Adi*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-120-blue)](https://github.com/facebookresearch/DeFormer)
 
 ---
 
