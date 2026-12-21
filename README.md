@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-20
+### 2026-12-21
 
-**[Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://huggingface.co/papers/2612.22924)** NEW
+**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
 
-*Published: 2026-12-14*
+*Published: 2026-12-03*
 
-*Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman*
+*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-83-blue)](https://github.com/facebookresearch/surround)
-
----
-
-
-**[H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection](https://huggingface.co/papers/2612.14489)** NEW
-
-*Published: 2026-12-09*
-
-*Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai, Dexiong Chen, Weiran Huang, Xuanlong Yu, Xi Shen*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-80-blue)](https://github.com/Intellindust-AI-Lab/H2-DETR)
+[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
 
 ---
 
 
-**[On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://huggingface.co/papers/2611.31184)** NEW
+**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
 
-*Published: 2026-11-23*
+*Published: 2026-12-04*
 
-*Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng*
+*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-224-blue)](https://github.com/Kiteretsu77/CodecOPSD)
-
----
-
-
-**[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://huggingface.co/papers/2612.19038)** NEW
-
-*Published: 2026-12-11*
-
-*Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/ArcheOne-AI/ArcheOne-3D)
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/AresCheah/UniGaussianGPT)
 
 ---
 
 
-**[Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](https://huggingface.co/papers/2612.10899)** NEW
+**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
+
+*Published: 2026-12-16*
+
+*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
+
+---
+
+
+**[DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://huggingface.co/papers/2612.09718)** NEW
+
+*Published: 2026-12-06*
+
+*Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/zhaorw02/DexWAM)
+
+---
+
+
+**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
 
 *Published: 2026-12-07*
 
-*Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang, Guanghui Ma, Minhua Xu, Yuanzhi Gan, Yuan Liu, Wenping Wang*
+*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-67-blue)](https://github.com/adamcwan/mathes)
+[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
 
 ---
 
