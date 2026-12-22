@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-21
+### 2026-12-22
 
-**[Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://huggingface.co/papers/2612.06252)** NEW
+**[vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture](https://huggingface.co/papers/2612.20556)** NEW
 
-*Published: 2026-12-03*
+*Published: 2026-12-13*
 
-*Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg*
+*Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia, Haibo Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-72-blue)](https://github.com/XinyueZhuXY/agentic-data-curation)
-
----
-
-
-**[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** NEW
-
-*Published: 2026-12-04*
-
-*Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/AresCheah/UniGaussianGPT)
+[![](https://img.shields.io/badge/GitHub%20Stars-165-blue)](https://github.com/vharness/veriDSH)
 
 ---
 
 
-**[AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709)** NEW
+**[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://huggingface.co/papers/2611.41797)** NEW
 
-*Published: 2026-12-16*
+*Published: 2026-11-30*
 
-*Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li, Weijia Chen, Ziyu Wan, Qifeng Chen, Hongyu Liu*
+*Siyuan Hu, Haiwen Diao, Kairui Hu, Weichen Fan, Ziwei Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-66-blue)](https://github.com/NoizAI/AuraWorld)
-
----
-
-
-**[DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://huggingface.co/papers/2612.09718)** NEW
-
-*Published: 2026-12-06*
-
-*Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu, Jiahui Tian, Shuhe Huang, Chengwen Zhang, Chendong Xiang, Kai Ma, Hengkai Tan, Jun Zhu*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-65-blue)](https://github.com/zhaorw02/DexWAM)
+[![](https://img.shields.io/badge/GitHub%20Stars-287-blue)](https://github.com/vlm-as-policy/RoMA)
 
 ---
 
 
-**[Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://huggingface.co/papers/2612.11222)** NEW
+**[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://huggingface.co/papers/2612.29558)** NEW
 
-*Published: 2026-12-07*
+*Published: 2026-12-17*
 
-*Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim, Jin-Hwa Kim, Dongyoon Han, Sangdoo Yun*
+*Remy Sabathier, David Novotny, Niloy J. Mitra, Tom Monnier*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-63-blue)](https://github.com/naver-ai/seoul-drive-model)
+[![](https://img.shields.io/badge/GitHub%20Stars-121-blue)](https://github.com/facebookresearch/ActionMeshV2)
+
+---
+
+
+**[Delta3R: Delta Memory for Streaming 3D Reconstruction](https://huggingface.co/papers/2612.31363)** NEW
+
+*Published: 2026-12-18*
+
+*Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-103-blue)](https://github.com/Wang-pengfei/WorldMirror-3)
+
+---
+
+
+**[InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](https://huggingface.co/papers/2611.40962)** NEW
+
+*Published: 2026-11-30*
+
+*Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan, Xianglong Yan, Yibai Chen, Xin Yan, Wenyi Li, Chunyu Liu, Yizhe Chi, Yong Yan, Youjie Zheng, Zheng Jiang, Calvin Xiao, Kaisen Yang, Huan-ang Gao*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-251-blue)](https://github.com/Einsia/InsightPro)
 
 ---
 
