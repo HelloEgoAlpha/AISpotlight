@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-25
+### 2026-12-26
 
-**[Roll-JEPA: Compressing the World Without Losing Control](https://huggingface.co/papers/2612.37438)** NEW
+**[State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs](https://huggingface.co/papers/2612.40097)** NEW
 
-*Published: 2026-12-23*
+*Published: 2026-12-24*
 
-*Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan, Ningyuan Zhao, Xiaobo Wang, Peiguang Jing*
+*Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao, Yifan Yuan*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-629-blue)](https://github.com/teee000/Roll-JEPA)
-
----
-
-
-**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://huggingface.co/papers/2612.39766)** NEW
-
-*Published: 2026-12-23*
-
-*Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, etc.*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-1,205-blue)](https://github.com/TIGER-AI-Lab/WebsiteBench)
+[![](https://img.shields.io/badge/GitHub%20Stars-160,451-blue)](https://github.com/anthropics/claude-code/issues/81955)
 
 ---
 
 
-**[ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS](https://huggingface.co/papers/2612.38455)** NEW
+**[LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://huggingface.co/papers/2612.38897)** NEW
 
 *Published: 2026-12-23*
 
-*Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu, Biao Wu, Jianfei Cai, Bohan Zhuang*
+*Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-186-blue)](https://github.com/ziplab/ZPressor)
+[![](https://img.shields.io/badge/GitHub%20Stars-1,320-blue)](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5)
 
 ---
 
 
-**[Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization](https://huggingface.co/papers/2612.36232)** NEW
+**[Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://huggingface.co/papers/2612.41432)** NEW
+
+*Published: 2026-12-24*
+
+*Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-164-blue)](https://github.com/mbzuai-oryx/LoopedWSP) ![](https://img.shields.io/badge/Citations-2-9cf)
+
+---
+
+
+**[Memor: Scaling Flexible Memory Decoding for Spatial Intelligence](https://huggingface.co/papers/2612.38632)** NEW
+
+*Published: 2026-12-23*
+
+*Nikhil Keetha, Yuchen Zhang, Johannes Schönberger, Duncan Zauss, Manuel Lopez-Antequera, Mehar Khurana, Darshil Jariwala, Minsik Jeon, Saksham Sharma, Jay Karhade, Omar Alama, Lorenzo Bertoni, Linfei Pan, Kevin Sheridan, Khiem Vuong, Jensen Zhou, Christian Richardt, Peter Hedman, Samuel Rota Bulò, Shubham Tulsiani, Sebastian Scherer, Wenshan Wang, Deva Ramanan, Peter Kontschieder*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-89-blue)](https://github.com/facebookresearch/memor)
+
+---
+
+
+**[Parallelizing Flows for One-Pass Action Generation](https://huggingface.co/papers/2612.37079)** NEW
 
 *Published: 2026-12-22*
 
-*Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan*
+*Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-135-blue)](https://github.com/netease-youdao/Confucius4-T3PO)
-
----
-
-
-**[DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction](https://huggingface.co/papers/2612.35478)** NEW
-
-*Published: 2026-12-21*
-
-*Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel, Sunghwan Hong, Marc Pollefeys*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-104-blue)](https://github.com/cvg/dmap) ![](https://img.shields.io/badge/Citations-1-9cf)
+[![](https://img.shields.io/badge/GitHub%20Stars-74-blue)](https://github.com/ky-ji/OneFlow)
 
 ---
 
