@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-30
+### 2026-12-31
 
-**[PITA: Unified Multimodal Flow Modeling in Raw Pixel Space](https://huggingface.co/papers/2612.30448)** NEW
+**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)** NEW
 
-*Published: 2026-12-18*
+*Published: 2026-12-26*
 
-*Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei, Lu Wang, Xiaobo Xia*
+*Konstantinos Sarantinos, Gregory Sarantinos*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/yizhangagi/PITA)
+[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/simeronAI/marlin)
 
 ---
 
 
-**[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://huggingface.co/papers/2612.44721)** NEW
+**[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252)** NEW
+
+*Published: 2026-12-19*
+
+*Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-282-blue)](https://github.com/waltonfuture/Riemann-8K/)
+
+---
+
+
+**[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** NEW
 
 *Published: 2026-12-28*
 
-*Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, etc.*
+*Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-99-blue)](https://github.com/inclusionAI/LLaDA3.0-Live)
-
----
-
-
-**[Coding2Anything](https://huggingface.co/papers/2612.11844)** NEW
-
-*Published: 2026-12-06*
-
-*Ke Wang, Jingtong Tan, Chengyu Shen, Zhen Hao Wong, Runming He, Haoyuan Liang, Xi Chen, Dave Christian Thio, Yunpu Xu, Guowen Li, Qiuyan Sun, Zhen Huang, Yizhi Gao, Yukang Huo, Fanyu Lin, Xinyu Liu, Bohan Zeng, Zhou Liu, Hongcheng Gao, Shipeng Luo, Guanting Dong, Gangtao Xin, Chong Chen, Zhenyu Liu, Wentao Zhang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-56-blue)](https://github.com/OpenDCAI/Coding2Anything)
+[![](https://img.shields.io/badge/GitHub%20Stars-110-blue)](https://github.com/YiMu-VidGen/YiMu)
 
 ---
 
 
-**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216)** NEW
+**[Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://huggingface.co/papers/2612.30011)** NEW
 
-*Published: 2026-12-02*
+*Published: 2026-12-18*
 
-*Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan*
+*Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/ernie-research/Beers)
+[![](https://img.shields.io/badge/GitHub%20Stars-93-blue)](https://github.com/BinCVER/Flash4DGS)
 
 ---
 
 
-**[A Simple World Action Model](https://huggingface.co/papers/2612.07966)** NEW
+**[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** NEW
 
-*Published: 2026-12-04*
+*Published: 2026-12-28*
 
-*Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang, Chenzhi Liu, Zanyi Wang, Xi Chen, Xiaojuan Qi, Yukang Chen, Zhe Lin, Manmohan Chandraker*
+*Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, etc.*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-55-blue)](https://github.com/adobe-research/ASimpleWAM)
+[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/OpenGWM/GWM-Elysium)
 
 ---
 
