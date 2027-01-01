@@ -11,59 +11,59 @@ Welcome to AI Spotlight — a curated list of the latest and trending AI researc
 
 
 
-### 2026-12-31
+### 2027-01-01
 
-**[Marlin: Recurrent KV Memory for Looped Language Models](https://huggingface.co/papers/2612.39723)** NEW
+**[Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://huggingface.co/papers/2612.41457)** NEW
 
-*Published: 2026-12-26*
+*Published: 2026-12-24*
 
-*Konstantinos Sarantinos, Gregory Sarantinos*
+*Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-408-blue)](https://github.com/simeronAI/marlin)
-
----
-
-
-**[Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://huggingface.co/papers/2612.32252)** NEW
-
-*Published: 2026-12-19*
-
-*Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-282-blue)](https://github.com/waltonfuture/Riemann-8K/)
+[![](https://img.shields.io/badge/GitHub%20Stars-735-blue)](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)
 
 ---
 
 
-**[YiMu: Direct Your Avatar in Real Time with Versatile Control](https://huggingface.co/papers/2612.45409)** NEW
+**[SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821)** NEW
+
+*Published: 2026-12-30*
+
+*Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi, Yidong He, Sicong Xie, Guannan Zhang, Xin Jin, Wenjun Zeng*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-153-blue)](https://github.com/Accio-org/SkyCUA)
+
+---
+
+
+**[Paidex: Dense Interaction Caption is All You Need](https://huggingface.co/papers/2612.44304)** NEW
 
 *Published: 2026-12-28*
 
-*Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen*
+*Primotion Team, Shiyi Liang, Xinpan Meng, Tong Lin, Haisen He, Yifan Bai, Zihao Liu, Siyi Lang, Yiming Mao, Zhijie Kang, Chi Zhang, Chunsen Huang, Hanqi Zhang, Gangcheng Zhang, Xinyuan Chang, Zhiheng Ma*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-110-blue)](https://github.com/YiMu-VidGen/YiMu)
-
----
-
-
-**[Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering](https://huggingface.co/papers/2612.30011)** NEW
-
-*Published: 2026-12-18*
-
-*Guoxi Huang, Ge Gao, Zipeng Qi, Haoran Wang, Zeke Xie, Nantheera Anantrasirichai*
-
-[![](https://img.shields.io/badge/GitHub%20Stars-93-blue)](https://github.com/BinCVER/Flash4DGS)
+[![](https://img.shields.io/badge/GitHub%20Stars-131-blue)](https://github.com/primotion-ai/Paidex)
 
 ---
 
 
-**[GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://huggingface.co/papers/2612.45408)** NEW
+**[States Before Pixels: Large-scale Text-to-Video Generation in Representation Space](https://huggingface.co/papers/2612.35523)** NEW
 
-*Published: 2026-12-28*
+*Published: 2026-12-21*
 
-*Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao, Xiaotian Yang, Zhiyue Zhao, Zhongyao Wang, Zongbao Zhang, Bo Peng, Chaofan Ma, Gengxiong Zhuang, Ji Zhao, Junshu Pan, Qian Yu, Xianghao Yu, Xuehai Bai, Yan Hu, Yuanyang Yin, Yuhan Zhang, Ziyang Chu, Zongyang Qiu, Huipeng Deng, Bin Fu, etc.*
+*Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan, Ziwei Liu*
 
-[![](https://img.shields.io/badge/GitHub%20Stars-82-blue)](https://github.com/OpenGWM/GWM-Elysium)
+[![](https://img.shields.io/badge/GitHub%20Stars-100-blue)](https://github.com/KlingAIResearch/WorldFlow)
+
+---
+
+
+**[VOVR: Effective Vision-Only Video Restoration](https://huggingface.co/papers/2612.37737)** NEW
+
+*Published: 2026-12-22*
+
+*Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang, Lei Zhang*
+
+[![](https://img.shields.io/badge/GitHub%20Stars-79-blue)](https://github.com/PolyU-VCLab/VOVR)
 
 ---
 
